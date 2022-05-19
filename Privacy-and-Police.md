@@ -7,7 +7,7 @@ Kirjia has up to this day released one game called Tilty.
 We would like to inform you about our privacy policy regarding your information and data.
 
 What data do we collect and why?
-We have a basic iformation from google play console which collects anonymous usage statistics.
+We have a basic Google Analytics which collects anonymous usage statistics,  google play console which collects anonymous usage statistics.
 This data is used to know the number of installation and unistall, we can track and resolve game crashes and errors.
 We do not collect any personal information. 
 Any data we receive comes from our third party partners and we do not share it with anyone else.
